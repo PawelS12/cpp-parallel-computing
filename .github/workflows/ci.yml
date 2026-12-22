@@ -1,0 +1,21 @@
+# Build, test and check formatting on every Pull Request and push to main (dev-workflow cmake-ci).
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:  # used by release.yml before publishing
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: PawelS12/dev-workflow/.github/workflows/cmake-ci.yml@v1
+    with:
+      # Linux only: Boost and TBB come from apt; on Windows they would need vcpkg or a manual install.
+      os: '["ubuntu-latest"]'
+      setup-command: sudo apt-get update && sudo apt-get install --yes libboost-dev libtbb-dev
+      # The thesis code is kept as submitted, so its formatting is not checked.
+      clang-format: false
