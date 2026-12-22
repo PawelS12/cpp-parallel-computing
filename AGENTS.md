@@ -11,7 +11,7 @@ Follow @.dev-workflow/workflow.md (branches, commits, changelog fragments, relea
 
 ## Build and test
 
-Needs a C++20 compiler (GCC 13+, Clang 17+ or MSVC 19.37+), CMake 3.20+, OpenMP and Boost (headers only); TBB is optional (with GCC, `std::execution::par` runs sequentially without it). On Ubuntu: `sudo apt-get install libboost-dev libtbb-dev`.
+Needs a C++20 compiler (GCC 13+, Clang 17+ or Visual Studio 2022), CMake 3.20+, OpenMP and Boost (headers only); TBB is optional (with GCC, `std::execution::par` runs sequentially without it). On Ubuntu: `sudo apt-get install libboost-dev libtbb-dev`.
 
 ```bash
 cmake -S . -B build && cmake --build build
