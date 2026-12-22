@@ -1,7 +1,7 @@
 # Modern C++ Parallel Programming
 
 [![CI](https://github.com/PawelS12/cpp-parallel-computing/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PawelS12/cpp-parallel-computing/actions/workflows/ci.yml)
-[![version](https://img.shields.io/badge/version-0.9.0-blue)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/github/license/PawelS12/cpp-parallel-computing)](LICENSE)
 
 > **Engineering thesis, completed in January 2026.** The code is final and kept as it was submitted. In December 2026 the repository was only adapted to [dev-workflow](https://github.com/PawelS12/dev-workflow), my shared release tooling: a CMake build, CI, a changelog with versioned releases, the MIT license and this documentation.
