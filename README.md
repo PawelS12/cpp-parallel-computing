@@ -1,5 +1,7 @@
 # Modern C++ Parallel Programming
 
+[![version](https://img.shields.io/badge/version-0.9.0-blue)](CHANGELOG.md)
+
 ## Overview
 
 This repository contains code written in modern C++ (C++17 and C++20), developed as part of an engineering project focused on parallel and concurrent programming.

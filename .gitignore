@@ -1,3 +1,30 @@
+# Build output
+build/
+out/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# Editors / OS
+.vscode/
+.idea/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit)
+.env
+.env.*
+
+# Programs built by hand and local notes
 *.exe
 /.vscode/
 /example/
@@ -13,7 +40,6 @@
 /pub/class_uml.puml
 /pub/pub_simulation
 /pub/wyniki.txt
-
 
 /matrix_vector/.vscode/
 /matrix_vector/mv
