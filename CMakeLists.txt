@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(cpp-parallel-computing VERSION 0.9.0 LANGUAGES CXX)
+project(cpp-parallel-computing VERSION 1.0.0 LANGUAGES CXX)
 
 # The programs use C++20 (std::jthread, std::format, semaphores, execution policies).
 set(CMAKE_CXX_STANDARD 20)
